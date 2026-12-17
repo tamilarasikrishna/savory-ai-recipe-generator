@@ -1,0 +1,10 @@
+{
+  "name": "Savorly — AI Recipe Generator",
+  "description": "Snap or upload any food photo to identify the dish and get a beginner-friendly recipe with ingredients, step-by-step instructions, smart swaps, and nutrition facts.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

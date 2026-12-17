@@ -1,0 +1,23 @@
+{
+  "1_recipe_name": "15-Minute Dorm-Style Spicy Penne Arrabbiata",
+  "2_ingredients_i_can_see_in_the_photo": [
+    "Penne pasta",
+    "Red tomato-chili sauce",
+    "Whole dried red chili pepper",
+    "Fresh basil leaves (plus a tiny herb sprig)"
+  ],
+  "3_extra_basics_i_might_need": [
+    "Cooking oil (olive or vegetable)",
+    "Salt",
+    "Garlic (fresh cloves or garlic powder)",
+    "1 cup canned crushed tomatoes or jarred marinara"
+  ],
+  "4_steps": [
+    "1. Boil the penne in salted water for 8–10 minutes until tender. Scoop out half a mug of starchy pasta water before draining!",
+    "2. Heat a drizzle of oil in a pan over medium heat, then sizzle the garlic and dried red chili for 30 seconds until fragrant.",
+    "3. Pour in the tomato sauce with a pinch of salt and let it bubble for 3–4 minutes.",
+    "4. Toss the drained pasta and a splash of that saved pasta water into the pan until every piece is glossy and coated.",
+    "5. Turn off the heat, tear the fresh basil leaves over the top, and dig in!"
+  ],
+  "5_one_fun_tip": "Break the dried chili open if you want finals-week level spice—just wash your hands right after before touching your eyes! (Bonus college hack: eat straight from the pot so you don't have to wash a bowl.)"
+}
